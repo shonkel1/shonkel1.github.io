@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Shounak Shrikant Kelkar</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Shounak Shrikant Kelkar, machine learning researcher working on vision-language models, language model reasoning and hyperbox-based learning.">
+<meta name="description" content="Shounak Shrikant Kelkar, machine learning researcher with broad interests, including large language models, vision-language models, hyperbox classifiers and bandit learning.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#17150f,#f4f0e4);--soft:light-dark(#5a564b,#b9b3a2);--rule:light-dark(#d9d5c9,#3b382e);--link:light-dark(#1746b8,#93b4ff);--sun:#f7c52d;--red:#d9301f;--blue:#1f4fd0;--dark:#17150f}
@@ -39,7 +39,7 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:10px;max
 .job{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 56px;padding:32px 0;border-top:1px solid var(--rule);align-items:center}
 .job p{margin-top:12px}
 .job .st{color:var(--soft);font-size:15px;margin-top:4px}
-dl{margin:0;background:var(--sun);color:var(--dark);padding:22px 24px}dt{font-size:15px}dt:not(:first-child){margin-top:14px}dd{margin:2px 0 0;font-size:19px;font-weight:700;line-height:1.35}
+.job.one{grid-template-columns:minmax(0,1fr)}
 pre{margin:0;background:#17150f;color:#f4f0e4;padding:22px;overflow-x:auto;font:15px/1.7 ui-monospace,Menlo,Consolas,monospace}
 pre b{color:var(--sun);font-weight:500}
 .job svg{display:block;width:100%;height:auto}
@@ -66,7 +66,7 @@ footer p{font-size:19px}
 <div class="hero">
  <div>
   <h1>Shounak Shrikant Kelkar</h1>
-  <p>I’m a machine learning researcher in Pune, India. I work on large language models and vision-language models, and on how they reason and where they fail.</p>
+  <p>I’m a machine learning researcher in Pune, India, with broad interests across the field. My work so far covers large language models, vision-language models, and hyperbox classifiers with bandit learning.</p>
   <p>I have an MSc in Data Science with Distinction from Heriot-Watt University and a BSc in Statistics from the University of Mumbai.</p>
   <p class="links" id="links"><a href="mailto:shounakkelkar@yahoo.com">shounakkelkar@yahoo.com</a></p>
  </div>
@@ -96,17 +96,12 @@ footer p{font-size:19px}
 <main>
 <section class="band" id="research"><div class="in">
  <h2>Research</h2>
- <article class="job"><div>
+ <article class="job one"><div>
   <h3>Adversarial robustness of vision-language models</h3>
   <p class="st">Ongoing, with Professor Aimen, IIT Jammu</p>
-  <p>Small changes to an image, often too slight for a person to notice, can change what a vision-language model says about it. I apply established adversarial attacks to LLaVA 1.5 and measure how its answers change.</p>
+  <p>Small changes to an image, often too slight for a person to notice, can change what a vision-language model says about it. I work on adversarial attacks that expose these weaknesses, and on defences against them.</p>
   <p>I’m also interested in a subtler failure, where a model recognises every object and attribute in an image but attaches an attribute to the wrong object.</p>
- </div>
- <dl>
-  <dt>Model</dt><dd>LLaVA 1.5</dd>
-  <dt>Attacks evaluated</dt><dd>FGSM</dd><dd>PGD, with L∞ and L2 constraints</dd><dd>AutoAttack</dd>
-  <dt>Measured with</dt><dd>Exact match, F1 and BLEU</dd>
- </dl></article>
+ </div></article>
  <article class="job"><div>
   <h3>Proving mathematical theorems with large language models</h3>
   <p class="st">MSc dissertation, Heriot-Watt University</p>
@@ -141,7 +136,7 @@ footer p{font-size:19px}
 
 <section class="band" id="experience" style="padding-top:0"><div class="in">
  <h2>Experience</h2>
- <div class="row"><div>Current</div><div><h3>Research intern, vision-language models</h3><p>With Professor Aimen, Indian Institute of Technology Jammu. Evaluating adversarial attacks on vision-language models and studying their robustness.</p></div></div>
+ <div class="row"><div>Current</div><div><h3>Research intern, vision-language models</h3><p>With Professor Aimen, Indian Institute of Technology Jammu. Adversarial attacks, defences and robustness in vision-language models.</p></div></div>
  <div class="row"><div>Current</div><div><h3>Research intern, hyperbox-based machine learning</h3><p>With Professor Gupta, Bhagwan Parshuram Institute of Technology, Guru Gobind Singh Indraprastha University. Developing hyperbox classifiers, writing independent implementations and comparing them with established baselines.</p></div></div>
 </div></section>
 
