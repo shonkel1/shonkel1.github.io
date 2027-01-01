@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Shounak Shrikant Kelkar</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Shounak Shrikant Kelkar, machine learning researcher with broad interests, including large language models, vision-language models, hyperbox classifiers and bandit learning.">
+<meta name="description" content="Shounak Shrikant Kelkar, machine learning researcher with broad interests, including large language models, vision-language models and hyperbox classifiers.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#17150f,#f4f0e4);--soft:light-dark(#5a564b,#b9b3a2);--rule:light-dark(#d9d5c9,#3b382e);--link:light-dark(#1746b8,#93b4ff);--sun:#f7c52d;--red:#d9301f;--blue:#1f4fd0;--dark:#17150f}
@@ -66,12 +66,12 @@ footer p{font-size:19px}
 <div class="hero">
  <div>
   <h1>Shounak Shrikant Kelkar</h1>
-  <p>I’m a machine learning researcher in Pune, India, with broad interests across the field. My work so far covers large language models, vision-language models, and hyperbox classifiers with bandit learning.</p>
+  <p>I’m a machine learning researcher in Pune, India, with broad interests across the field. My work so far covers large language models, vision-language models, and hyperbox classifiers.</p>
   <p>I have an MSc in Data Science with Distinction from Heriot-Watt University and a BSc in Statistics from the University of Mumbai.</p>
   <p class="links" id="links"><a href="mailto:shounakkelkar@yahoo.com">shounakkelkar@yahoo.com</a></p>
  </div>
  <figure>
-  <svg viewBox="0 0 640 520" role="img" aria-label="A red cube labelled blue cube, next to a blue ball labelled red ball">
+  <svg viewBox="0 0 640 520" role="img" aria-label="A red cube labelled cube, next to a blue ball labelled ball">
    <defs>
     <radialGradient id="b" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#5f8cff"/><stop offset=".5" stop-color="#1f4fd0"/><stop offset="1" stop-color="#122f86"/></radialGradient>
    </defs>
@@ -84,11 +84,11 @@ footer p{font-size:19px}
    <circle cx="462" cy="334" r="104" fill="url(#b)"/>
    <g font-family="Schibsted Grotesk,system-ui,sans-serif" font-weight="700" font-size="27" fill="#17150f" text-anchor="middle">
     <path d="M181 142V190M462 142V220" stroke="#17150f" stroke-width="3"/>
-    <rect x="91" y="88" width="180" height="54" fill="#fff"/><text x="181" y="124">“blue cube”</text>
-    <rect x="372" y="88" width="180" height="54" fill="#fff"/><text x="462" y="124">“red ball”</text>
+    <rect x="91" y="88" width="180" height="54" fill="#fff"/><text x="181" y="124">“cube”</text>
+    <rect x="372" y="88" width="180" height="54" fill="#fff"/><text x="462" y="124">“ball”</text>
    </g>
   </svg>
-  <figcaption>A binding failure, illustrated. Both objects and both colours are right, but they are paired the wrong way round.</figcaption>
+  <figcaption>Vision-language models connect what is in an image to words. Illustration only.</figcaption>
  </figure>
 </div>
 </header>
@@ -100,7 +100,7 @@ footer p{font-size:19px}
   <h3>Adversarial robustness of vision-language models</h3>
   <p class="st">Ongoing, with Professor Aimen, IIT Jammu</p>
   <p>Small changes to an image, often too slight for a person to notice, can change what a vision-language model says about it. I work on adversarial attacks that expose these weaknesses, and on defences against them.</p>
-  <p>I’m also interested in a subtler failure, where a model recognises every object and attribute in an image but attaches an attribute to the wrong object.</p>
+  <p>I’m also interested in how reliably these models understand what an image shows.</p>
  </div></article>
  <article class="job"><div>
   <h3>Proving mathematical theorems with large language models</h3>
@@ -113,31 +113,30 @@ footer p{font-size:19px}
   <b>exact</b> Nat.add_comm a b</pre>
  <figcaption>Lean accepts a proof only if every step checks. This is a small example of the language, not one from the dissertation.</figcaption></figure></article>
  <article class="job"><div>
-  <h3>Hyperbox classifiers and bandits</h3>
+  <h3>Hyperbox classifiers</h3>
   <p class="st">Ongoing, with Professor Gupta, BPIT</p>
-  <p>Hyperbox classifiers describe each class with boxes in feature space, so their decision boundaries are explicit. I develop these methods and compare them with established hyperbox baselines. One paper is accepted. We are now developing a new implementation that combines hyperbox representations with contextual bandit learning.</p>
+  <p>Hyperbox classifiers describe each class with boxes in feature space, so their decision boundaries are explicit. My accepted paper is an analysis: it reviews and compares existing hyperbox classifiers and identifies directions for future research. I am now developing a new method, with a second manuscript in the works.</p>
  </div>
- <figure><svg viewBox="0 0 480 270" role="img" aria-label="Two overlapping boxes, each enclosing the points of one class">
+ <figure><svg viewBox="0 0 480 270" role="img" aria-label="Two separate boxes, each enclosing the points of one class">
   <path d="M30 10V240H470" fill="none" stroke="currentColor" stroke-width="2"/>
-  <rect x="60" y="86" width="230" height="130" fill="#d9301f" fill-opacity=".2" stroke="#d9301f" stroke-width="3"/>
+  <rect x="60" y="86" width="140" height="130" fill="#d9301f" fill-opacity=".2" stroke="#d9301f" stroke-width="3"/>
   <rect x="222" y="34" width="220" height="122" fill="#1f4fd0" fill-opacity=".25" stroke="#4a78ee" stroke-width="3"/>
-  <rect x="222" y="86" width="68" height="70" fill="#f7c52d"/>
   <g id="pts"></g>
-  <g font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="16" fill="currentColor"><text x="60" y="76">Class A</text><text x="442" y="24" text-anchor="end">Class B</text><text x="300" y="186">Overlap: which class?</text></g>
- </svg><figcaption>Two hyperboxes in two dimensions. Points in the overlap could belong to either class. Illustration only.</figcaption></figure></article>
+  <g font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="16" fill="currentColor"><text x="60" y="76">Class A</text><text x="442" y="24" text-anchor="end">Class B</text></g>
+ </svg><figcaption>Two hyperboxes in two dimensions. Each box encloses the points of one class. Illustration only.</figcaption></figure></article>
 </div></section>
 
 <section class="band" id="publications" style="padding-top:0"><div class="in">
  <h2>Publications and talks</h2>
- <div class="row"><div><span class="tag">Accepted</span></div><div><h3>An Unexplored Perspective of AI with the Hyperbox Classifier</h3><p>Computación y Sistemas, Topical Section on Hybrid Intelligent Systems. Scheduled for publication in March 2027. Indexed in Scopus and Web of Science.</p></div></div>
- <div class="row"><div>In preparation</div><div><h3>Hyperbox representations with contextual bandit learning</h3><p>A new hyperbox-based implementation. The manuscript is being prepared for submission.</p></div></div>
- <div class="row"><div>Talk, 2026</div><div><h3>Research on hyperboxes</h3><p>Presented at ISCI 2026, Tijuana, Mexico.</p></div></div>
+ <div class="row"><div><span class="tag">Accepted</span></div><div><h3>An Unexplored Perspective of AI with the Hyperbox Classifier</h3><p>A review and comparison of existing hyperbox classifiers. Computación y Sistemas, Topical Section on Hybrid Intelligent Systems. Scheduled for publication in March 2027. Indexed in Scopus and Web of Science.</p></div></div>
+ <div class="row"><div>In preparation</div><div><h3>Second manuscript on hyperbox classifiers</h3><p>Introduces a new method. The manuscript is being prepared for submission.</p></div></div>
+ <div class="row"><div>Talk, 2026</div><div><h3>Research on hyperboxes</h3><p>Presented online at ISCI 2026.</p></div></div>
 </div></section>
 
 <section class="band" id="experience" style="padding-top:0"><div class="in">
  <h2>Experience</h2>
  <div class="row"><div>Current</div><div><h3>Research intern, vision-language models</h3><p>With Professor Aimen, Indian Institute of Technology Jammu. Adversarial attacks, defences and robustness in vision-language models.</p></div></div>
- <div class="row"><div>Current</div><div><h3>Research intern, hyperbox-based machine learning</h3><p>With Professor Gupta, Bhagwan Parshuram Institute of Technology, Guru Gobind Singh Indraprastha University. Developing hyperbox classifiers, writing independent implementations and comparing them with established baselines.</p></div></div>
+ <div class="row"><div>Current</div><div><h3>Research intern, hyperbox-based machine learning</h3><p>With Professor Gupta, Bhagwan Parshuram Institute of Technology, Guru Gobind Singh Indraprastha University. Reviewed and compared existing hyperbox classifiers for the accepted paper. Now developing a new method.</p></div></div>
 </div></section>
 
 <section class="band" id="education" style="padding-top:0"><div class="in">
@@ -173,10 +172,11 @@ const box=document.getElementById('links');
 for(const [name,url] of Object.entries(links)) if(url){
   const a=document.createElement('a');a.href=url;a.textContent=name;box.append(' · ',a);
 }
-const a=[[84,120],[110,180],[136,108],[150,160],[178,196],[186,130],[204,170],[262,196],[240,120],[272,140]],b=[[250,58],[300,70],[330,120],[346,58],[372,96],[392,136],[410,66],[424,112],[258,104],[314,142]];
+const a=[[75,120],[90,180],[106,108],[115,160],[132,196],[137,130],[148,170],[183,196],[170,120],[189,140]],b=[[250,58],[300,70],[330,120],[346,58],[372,96],[392,136],[410,66],[424,112],[258,104],[314,142]];
 const dot=c=>([x,y])=>`<circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="#fff" stroke-width="1.5"/>`;
 document.getElementById('pts').innerHTML=a.map(dot('#d9301f')).join('')+b.map(dot('#1f4fd0')).join('');
 }
 </script>
 </body>
 </html>
+
